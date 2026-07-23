@@ -1,16 +1,17 @@
-## Hi there 👋
+### Qelvox
 
-<!--
-**Qelvox/Qelvox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Qelvox is a technology company building tools and AI products.
 
-Here are some ideas to get you started:
+I'm a CS student building in public. All projects under the Qelvox brand are listed here.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Focus Areas**
+- Tools for productivity
+- Applied AI
+- Systems and software
+
+**Links**
+- X: [@qelvox](https://x.com/qelvox)
+- Website: [qelvox.com](https://qelvox.com)
+
+---
+Qelvox — Building useful tools
